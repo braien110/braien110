@@ -19,7 +19,7 @@ Estudo desenvolvimento web pelo SENAI e tenho interesse em construir sistemas, A
 | Projeto | Descrição |
 | --- | --- |
 | [SGI — Sistema de Gestão de Interclasses](https://github.com/Tumemo/SGI) | Projeto em equipe: desenvolvimento back-end e gestão da equipe. |
-| [BarberFlow](https://github.com/braien110/barbearia) | Sistema SaaS de gestão de barbearias em PHP e MySQL, em desenvolvimento. |
+| [BarberFlow](https://github.com/braien110/barberflow) | Sistema SaaS de gestão de barbearias em PHP e MySQL, em desenvolvimento. |
 | [Controle de Estudos](https://github.com/braien110/ControleDeEstudos) | Organização de temas, sessões e histórico de estudos com Laravel. |
 | [Sistema de Agendamento](https://github.com/braien110/Sistema_Agendamento_Barbearia) | Gestão operacional de barbearias, clientes e serviços. |
 

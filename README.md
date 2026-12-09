@@ -1,4 +1,4 @@
-# Olá, sou Braien Galvão! 👋
+# Olá, sou Braien Galvão! 
 
 **Desenvolvedor Web | Back-end | Full Stack em formação**
 

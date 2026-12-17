@@ -15,9 +15,11 @@ Estudo desenvolvimento web pelo SENAI e tenho interesse em construir sistemas, A
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-**Quero aprender em breve:**
+**Próximo aprendizado: Rust** 🦀
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) 🦀
+Quero aprender Rust para explorar o novo [Laravel Rust](https://laravel.com/blog/introducing-laravel-for-rust), que está em beta.
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 
 ## Projetos em destaque
 

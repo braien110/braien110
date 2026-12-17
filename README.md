@@ -15,6 +15,12 @@ Estudo desenvolvimento web pelo SENAI e tenho interesse em construir sistemas, A
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
+## Próximos estudos
+
+Quero aprender Rust em breve. 🦀
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+
 ## Projetos em destaque
 
 | Projeto | Descrição |
